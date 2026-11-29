@@ -1,0 +1,15 @@
+name: Delia site checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  links-and-copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s scripts -p 'test_check_site.py'
+      - run: python3 scripts/check_site.py
