@@ -2,7 +2,7 @@
   "use strict";
 
   // Assemble the address only after a visitor asks to reveal it.
-  const supportAddress = () => ["delia", "support"].join("") + "@" + ["gmail", "com"].join(".");
+  const supportAddress = () => ["hello"].join("") + "@" + ["joindelia", "com"].join(".");
 
   document.querySelectorAll("[data-support-contact]").forEach((contact) => {
     const reveal = contact.querySelector("[data-reveal-email]");
