@@ -11,8 +11,7 @@
   <meta property="og:title" content="Support | Delia" />
   <link rel="icon" type="image/png" href="delia-icon.png" />
   <link rel="apple-touch-icon" href="delia-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=support-reveal-1" />
-  <script src="support-contact.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=support-faq-1" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -43,23 +42,30 @@
       <p class="page-hero__intro">Get help with the app, your subscription, or a technical issue.</p>
     </section>
 
-    <section class="support-content" aria-labelledby="contact-title">
+    <section class="support-content" aria-labelledby="faq-title">
       <div class="support-card">
-        <h2 id="contact-title">Contact us</h2>
-        <p>Reveal our email address below. You can copy it or open your preferred email app.</p>
-        <div class="support-contact" data-support-contact>
-          <button class="support-button" type="button" data-reveal-email aria-expanded="false" aria-controls="support-email-details">Show support email</button>
-          <div class="support-contact__details" id="support-email-details" hidden>
-            <p class="support-contact__email" data-support-address></p>
-            <div class="support-contact__actions">
-              <button class="support-button support-button--secondary" type="button" data-copy-email>Copy email address</button>
-              <a class="support-button support-button--secondary" data-open-email>Open email app</a>
-            </div>
-            <p class="support-contact__status" data-copy-status role="status" aria-live="polite"></p>
-          </div>
-          <noscript><p>Please enable JavaScript to reveal our support email, or contact us through Feedback in Delia.</p></noscript>
-        </div>
-        <p class="support-note">For technical issues, include your device model and Delia version so we can help.</p>
+        <h2 id="faq-title">Frequently asked questions</h2>
+
+        <section class="support-faq-item" aria-labelledby="subscription-title">
+          <h3 id="subscription-title">How do I manage or cancel my subscription?</h3>
+          <p>On your iPhone, open <strong>Settings &gt; Apple ID &gt; Subscriptions</strong>, select <strong>Delia</strong>, and choose an option to manage or cancel your subscription. Deleting the app or its data does not cancel your subscription.</p>
+        </section>
+
+        <section class="support-faq-item" aria-labelledby="restore-title">
+          <h3 id="restore-title">How do I restore purchases?</h3>
+          <p>Use the same App Store account you used for your purchase, then open <strong>Delia &gt; Settings &gt; Restore Purchases</strong>. Restoring checks for eligible purchases; it does not restart an expired subscription.</p>
+        </section>
+
+        <section class="support-faq-item" aria-labelledby="deletion-title">
+          <h3 id="deletion-title">How do I delete my account data?</h3>
+          <p>In Delia, open <strong>Settings &gt; Delete Delia Data</strong>, type <strong>delete</strong>, then tap <strong>Delete Data</strong>. Sign in first if you also want to request deletion of your account archive. Keep an internet connection while deleting, and retry if the app reports an error.</p>
+          <p>See our <a href="privacy.html#control">Privacy Policy</a> for details about retained records, or <a href="#contact-title">contact support</a> for help.</p>
+        </section>
+
+        <section class="support-faq-item" aria-labelledby="contact-title">
+          <h3 id="contact-title">How can I contact support?</h3>
+          <p>Email <a href="mailto:hello@joindelia.com?subject=Delia%20support">hello@joindelia.com</a>. For technical issues, include your device model and Delia version so we can help.</p>
+        </section>
       </div>
     </section>
   </main>
