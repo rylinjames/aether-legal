@@ -1,0 +1,265 @@
+/* Landing-only styles. Legal pages keep using styles.css unchanged. */
+
+.landing {
+  background:
+    radial-gradient(1200px 520px at 12% -10%, rgba(197, 176, 232, 0.45), transparent 62%),
+    radial-gradient(900px 480px at 100% 0%, rgba(116, 83, 214, 0.12), transparent 58%),
+    var(--background);
+}
+
+.landing-hero {
+  padding: 48px 0 56px;
+}
+
+.landing-hero__inner {
+  max-width: 760px;
+}
+
+.landing-hero__icon {
+  width: 96px;
+  height: 96px;
+  margin: 0 0 28px;
+  border-radius: 24px;
+  box-shadow: 0 22px 46px rgba(74, 47, 133, 0.24);
+}
+
+.landing-hero__brand {
+  margin: 0 0 12px;
+  color: var(--violet-dark);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.landing-hero h1 {
+  max-width: 14ch;
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(2rem, 8vw, 3.75rem);
+  font-weight: 780;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+}
+
+.landing-hero__subtitle {
+  margin: 18px 0 0;
+  color: var(--violet-dark);
+  font-size: clamp(1.25rem, 3.4vw, 1.75rem);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.landing-hero__intro {
+  max-width: 38rem;
+  margin: 18px 0 0;
+  color: #40364d;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+/* Official black App Store badge. Do not recolor, rotate, or crop.
+   Clear space equals one-quarter of the badge height (14px at 56px tall).
+   Minimum on-screen height is 40px. One badge per page. */
+.landing-badge {
+  margin-top: 20px;
+}
+
+.landing-badge__link {
+  display: inline-flex;
+  padding: 14px;
+  margin-left: -14px;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.landing-badge__link img {
+  display: block;
+  width: 168px;
+  height: 56px;
+}
+
+.landing-hero__note {
+  max-width: 36rem;
+  margin: 4px 0 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.landing-features {
+  padding: 12px 0 72px;
+}
+
+.landing-features h2,
+.landing-panel h2 {
+  max-width: 22ch;
+  margin: 0 0 14px;
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.landing-section__lead {
+  max-width: 40rem;
+  margin: 0 0 36px;
+  color: #40364d;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.landing-feature-grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.landing-feature-grid li {
+  height: 100%;
+  padding: 24px 22px 26px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(67, 42, 105, 0.06);
+}
+
+.landing-feature-grid h3 {
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.landing-feature-grid p {
+  margin: 0;
+  color: #40364d;
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.landing-details {
+  padding: 0 0 48px;
+}
+
+.landing-details__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.landing-panel {
+  padding: 28px 24px 30px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.landing-panel p {
+  margin: 0 0 14px;
+  color: #40364d;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.landing-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.landing-panel--violet {
+  color: #f7f5fb;
+  background:
+    linear-gradient(165deg, #5b3aa8 0%, #241836 72%);
+  border-color: transparent;
+  box-shadow: 0 18px 40px rgba(36, 24, 54, 0.22);
+}
+
+.landing-panel--violet .eyebrow {
+  color: #d9c8f6;
+}
+
+.landing-panel--violet h2,
+.landing-panel--violet p {
+  color: #f7f5fb;
+}
+
+.landing-prices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 16px !important;
+}
+
+.landing-prices span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 14px;
+  color: #241836;
+  background: #efe6ff;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 750;
+}
+
+.landing-panel__fine {
+  color: #ddd4ec !important;
+  font-size: 0.88rem !important;
+  line-height: 1.55 !important;
+}
+
+.landing-disclaimer {
+  padding: 0 0 72px;
+}
+
+.landing-disclaimer p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+@media (min-width: 700px) {
+  .landing-hero {
+    padding: 72px 0 80px;
+  }
+
+  .landing-hero__icon {
+    width: 120px;
+    height: 120px;
+    border-radius: 30px;
+  }
+
+  .landing-feature-grid,
+  .landing-details__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .landing-features {
+    padding-bottom: 88px;
+  }
+
+  .landing-panel {
+    padding: 36px 32px 38px;
+  }
+}
+
+@media (min-width: 960px) {
+  .landing-feature-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .landing-details__grid {
+    align-items: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing,
+  .landing * {
+    scroll-behavior: auto;
+  }
+}
