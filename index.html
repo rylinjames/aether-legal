@@ -8,10 +8,13 @@
   <title>Delia: Your Dream Life Awaits</title>
   <link rel="canonical" href="https://joindelia.com/" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Delia" />
   <meta property="og:url" content="https://joindelia.com/" />
   <meta property="og:title" content="Delia: Your Dream Life Awaits" />
   <meta property="og:description" content="Listen to your future self. Turn your desires and intentions into narrated future memories, personal affirmations, and a vision board that grows with you." />
+  <!-- Social image path placeholder: use the app icon until the final share artwork is ready. -->
   <meta property="og:image" content="https://joindelia.com/delia-icon.png" />
+  <meta property="og:image:alt" content="Delia app icon" />
   <link rel="icon" type="image/png" href="delia-icon.png" />
   <link rel="apple-touch-icon" href="delia-icon.png" />
   <link rel="stylesheet" href="styles.css?v=support-reveal-1" />
@@ -39,7 +42,7 @@
     </div>
   </header>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1" aria-labelledby="page-title">
     <section class="landing-hero" aria-labelledby="page-title">
       <div class="page-shell landing-hero__inner">
         <img class="landing-hero__icon" src="delia-icon.png" alt="Delia app icon" width="152" height="152" />
@@ -51,7 +54,7 @@
           <a class="landing-badge__link" href="https://apps.apple.com/app/id6809061351">
             <img
               src="download-on-the-app-store.svg"
-              alt="Download on the App Store"
+              alt="Download Delia on the App Store"
               width="168"
               height="56"
             />
@@ -66,7 +69,7 @@
         <h2 id="features-title">A personal daily practice for the life you want to create</h2>
         <p class="landing-section__lead">Share your desires and context, then step into narrated future-memory stories where those desires feel real, grounded, and part of everyday life.</p>
 
-        <ul class="landing-feature-grid">
+        <ul class="landing-feature-grid" role="list">
           <li>
             <h3>Personalized future stories</h3>
             <p>Delia writes first-person future memories around your desires, context, and chosen story ideas.</p>
@@ -95,7 +98,7 @@
       </div>
     </section>
 
-    <section class="landing-details">
+    <div class="landing-details">
       <div class="page-shell landing-details__grid">
         <article class="landing-panel" aria-labelledby="privacy-title">
           <p class="eyebrow">Privacy and sync</p>
@@ -112,13 +115,13 @@
           <p class="landing-panel__fine">Subscriptions auto-renew unless cancelled at least 24 hours before the end of the period. Manage or cancel your subscription from Delia or App Store settings.</p>
         </article>
       </div>
-    </section>
+    </div>
 
-    <section class="landing-disclaimer">
+    <div class="landing-disclaimer">
       <div class="page-shell">
         <p>Delia is for relaxation, motivation, and personal growth, and is not a medical or therapeutic service.</p>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">
