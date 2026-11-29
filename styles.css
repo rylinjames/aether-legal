@@ -480,6 +480,9 @@ h1 {
 }
 
 .footer-links a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
   color: var(--ink-soft);
   font-size: 13px;
   font-weight: 700;
@@ -488,6 +491,11 @@ h1 {
 
 .footer-links a:hover {
   color: var(--violet-dark);
+}
+
+.footer-links a:focus-visible {
+  outline: 2px solid var(--violet-dark);
+  outline-offset: 4px;
 }
 
 @media (max-width: 820px) {
@@ -664,6 +672,31 @@ h1 {
 
 .support-card > p {
   color: var(--ink-soft);
+}
+
+.support-faq-item {
+  padding-top: 24px;
+}
+
+.support-faq-item + .support-faq-item {
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.support-faq-item h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  line-height: 1.4;
+  scroll-margin-top: 110px;
+}
+
+.support-faq-item p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.support-faq-item p + p {
+  margin-top: 12px;
 }
 
 .support-button {
